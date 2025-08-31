@@ -1,8 +1,6 @@
 <div align="center">
   <br />
-    <a href="#" target="_blank">
-      <img src="public/readme/hero.webp" alt="Project Banner">
-    </a>
+     <a align="center">YoutubeTweet</a>
   <br />
 
   <div>
